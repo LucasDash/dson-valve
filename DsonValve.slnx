@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/DsonValve.Core/DsonValve.Core.csproj" />
+  <Project Path="src/DsonValve.Cli/DsonValve.Cli.csproj" />
+  <Project Path="tests/DsonValve.Tests/DsonValve.Tests.csproj" />
+</Solution>

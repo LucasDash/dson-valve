@@ -1,0 +1,114 @@
+[
+  {
+    "OriginalFile": "BaseAudit.cs",
+    "OriginalSha256": "5b2783a4d10bf347cf609b8c18fe3e17b23566627c92aafdfab763a25f16561a",
+    "ExtractedFile": "src/DsonValve.Core/BaseAudit.cs",
+    "Transformation": "Namespace DazLibrary.DirectDson to DsonValve; UTF-8 without BOM; line endings normalized to LF",
+    "ExtractedSha256": "9eae15fb4a85d06957f37a1bb72365756f77877f510f62213fd71b0e62056ce5"
+  },
+  {
+    "OriginalFile": "DmxSkinning.cs",
+    "OriginalSha256": "8ae39e68eda656191821ee1e200966ceed1e7da3e158a56056c07e1e0fcde2f6",
+    "ExtractedFile": "src/DsonValve.Core/DmxSkinning.cs",
+    "Transformation": "Namespace DazLibrary.DirectDson to DsonValve; UTF-8 without BOM; line endings normalized to LF",
+    "ExtractedSha256": "30c30c9aa0f7c10d6006ef6ea1cd021350fe7f2a01923d272356bd8e043fb33c"
+  },
+  {
+    "OriginalFile": "DsonGeometryReader.cs",
+    "OriginalSha256": "22b16d00b07b85ffa752389c04b5e4f20e4597480944b54a0fd64c65611f7b66",
+    "ExtractedFile": "src/DsonValve.Core/DsonGeometryReader.cs",
+    "Transformation": "Namespace DazLibrary.DirectDson to DsonValve; UTF-8 without BOM; line endings normalized to LF",
+    "ExtractedSha256": "3d335985a791a248b3cdef8306bbaf33a4f53bd5a06d48f984af7ba1f2bb894f"
+  },
+  {
+    "OriginalFile": "DsonRigReader.cs",
+    "OriginalSha256": "e99a0f41117a467f80b163bba44df349f7f9d914a1684a93aca33613b7d82781",
+    "ExtractedFile": "src/DsonValve.Core/DsonRigReader.cs",
+    "Transformation": "Namespace DazLibrary.DirectDson to DsonValve; UTF-8 without BOM; line endings normalized to LF",
+    "ExtractedSha256": "aad388e34c71fe9009c8e557b94080b93596847ba8ecccf762b35fce2d4b255c"
+  },
+  {
+    "OriginalFile": "DsonStaticMesh.cs",
+    "OriginalSha256": "ae0d99543b5228980d888c42dd00002baf1c56e9fb3863b65661054043ab967b",
+    "ExtractedFile": "src/DsonValve.Core/DsonStaticMesh.cs",
+    "Transformation": "Namespace DazLibrary.DirectDson to DsonValve; UTF-8 without BOM; line endings normalized to LF",
+    "ExtractedSha256": "95cbfa8b0d9e6983358f6354240079605cf4e24de362456d982d153c3e74abde"
+  },
+  {
+    "OriginalFile": "SkeletalBaseExport.cs",
+    "OriginalSha256": "32cb2a137d401772bd4d22ac295dc47e0a4dd63bfc06ac656893118ea00a3384",
+    "ExtractedFile": "src/DsonValve.Core/SkeletalBaseExport.cs",
+    "Transformation": "Namespace DazLibrary.DirectDson to DsonValve; UTF-8 without BOM; line endings normalized to LF",
+    "ExtractedSha256": "96a85498b19941aed068c1adb9bcc7b34d71391953bdaad0492d3f67f63b719a"
+  },
+  {
+    "OriginalFile": "SkeletalDmxVerifier.cs",
+    "OriginalSha256": "d729a2528c1e58096908554b48af27d6acf29f6412add85bfe53874a336b676e",
+    "ExtractedFile": "src/DsonValve.Core/SkeletalDmxVerifier.cs",
+    "Transformation": "Namespace DazLibrary.DirectDson to DsonValve; UTF-8 without BOM; line endings normalized to LF",
+    "ExtractedSha256": "35d2cd236dbd502f4bef435b33930eb9ec4689731c3b4f802f33a029b5c34640"
+  },
+  {
+    "OriginalFile": "StaticMeshExport.cs",
+    "OriginalSha256": "30668148ed18aa432e3c07dd009e53c56a1e759ec4d415227ad300e00738e5d5",
+    "ExtractedFile": "src/DsonValve.Core/StaticMeshExport.cs",
+    "Transformation": "Namespace DazLibrary.DirectDson to DsonValve; UTF-8 without BOM; line endings normalized to LF",
+    "ExtractedSha256": "c366514c8b3b21c286abc667abd94155f1fa1301136a3da8c78241f15bad6819"
+  },
+  {
+    "OriginalFile": "SyntheticSkinFixture.cs",
+    "OriginalSha256": "11d76765d8e2addc7947c194c8c5cad22c27cf3b80a05cff3ccc85f59b23281e",
+    "ExtractedFile": "src/DsonValve.Core/SyntheticSkinFixture.cs",
+    "Transformation": "Namespace DazLibrary.DirectDson to DsonValve; UTF-8 without BOM; synthetic material prefix generalized to synthetic/materials; line endings normalized to LF",
+    "ExtractedSha256": "2899717688debb33329004eec76c45b52ae4179843d1bb7270e81af500205e35"
+  },
+  {
+    "OriginalFile": "ValveDmxWriter.cs",
+    "OriginalSha256": "7a0d177c63849e6a4275f1841492a973368edec30a37803513eacaec8262de7a",
+    "ExtractedFile": "src/DsonValve.Core/ValveDmxWriter.cs",
+    "Transformation": "Namespace DazLibrary.DirectDson to DsonValve; UTF-8 without BOM; line endings normalized to LF",
+    "ExtractedSha256": "333cd76b21f07f48b92edcbe78d38ac0bdba372b579fecae578acc731f4516d0"
+  },
+  {
+    "OriginalFile": "ValveSmdProbe.cs",
+    "OriginalSha256": "640bf350416c1c989e6fe1c43bbf8fa75faedd6139d1ebc1171b335a69be8149",
+    "ExtractedFile": "src/DsonValve.Core/ValveSmdProbe.cs",
+    "Transformation": "Namespace DazLibrary.DirectDson to DsonValve; UTF-8 without BOM; line endings normalized to LF",
+    "ExtractedSha256": "fa49a0f82c2a252b1186ee6c07f597ec89a7dc1a38161cb41f4d3eb68d027cef"
+  },
+  {
+    "OriginalFile": "ProbeChecks.cs",
+    "OriginalSha256": "ff8c66a0e26c35b03285e83e7d38eac74f0b5f58fda457bf077c3feed63d5e29",
+    "ExtractedFile": "tests/DsonValve.Tests/ProbeChecks.cs",
+    "Transformation": "Namespace DazLibrary.DirectDson to DsonValve; UTF-8 without BOM; line endings normalized to LF",
+    "ExtractedSha256": "1d945e61febed7bb4278ddd8c7c5be50053480f82f3345d570191f2c6024e1af"
+  },
+  {
+    "OriginalFile": "RigReaderChecks.cs",
+    "OriginalSha256": "4e0b32be7456d7c8cb2981fd79558944d690391e44491d7e49f591e804ef854b",
+    "ExtractedFile": "tests/DsonValve.Tests/RigReaderChecks.cs",
+    "Transformation": "Namespace DazLibrary.DirectDson to DsonValve; UTF-8 without BOM; line endings normalized to LF",
+    "ExtractedSha256": "3accf83bd6334b44776493fedbdc5d2935113b6644505cb08c0a769977d41215"
+  },
+  {
+    "OriginalFile": "SkinningChecks.cs",
+    "OriginalSha256": "a3c4fde837c27637da78744dea6655193bde2fb602ee9830a198032a71307a37",
+    "ExtractedFile": "tests/DsonValve.Tests/SkinningChecks.cs",
+    "Transformation": "Namespace DazLibrary.DirectDson to DsonValve; UTF-8 without BOM; line endings normalized to LF",
+    "ExtractedSha256": "24a863ad2f51e8bfb4ed8edf335d8cfef12200d844257932b2604aebfd1a3452"
+  },
+  {
+    "OriginalFile": "StaticMeshChecks.cs",
+    "OriginalSha256": "456a93faf595148681f4c26d4a21fb21af9a5f7014a64def84de0ac510fa33a6",
+    "ExtractedFile": "tests/DsonValve.Tests/StaticMeshChecks.cs",
+    "Transformation": "Namespace DazLibrary.DirectDson to DsonValve; UTF-8 without BOM; line endings normalized to LF",
+    "ExtractedSha256": "fc22d731848968b0592f0b62cce707c01123e772e8bc4764f38424b22e252375"
+  },
+  {
+    "OriginalFile": "Program.cs",
+    "OriginalSha256": "e3ba8fc6f22e55a26720af7675fbef33b42a90338b808d39e9c90b1df1424d5b",
+    "ExtractedFile": "src/DsonValve.Cli/Program.cs",
+    "Transformation": "Namespace DazLibrary.DirectDson to DsonValve; UTF-8 without BOM; self-test entry points moved to test runner; --help added; line endings normalized to LF",
+    "ExtractedSha256": "dc24d7c69d77cbb1415c2c37f9b28b914217c2213983e4b2650c8bc28dfdc0e0"
+  }
+]
